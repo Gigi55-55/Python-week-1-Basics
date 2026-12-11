@@ -16,13 +16,26 @@ my_last_name = "your last name"
 # a string variable is surrounded by double quotation ""
 # or single quotations ''
 # whichever one you use you must be consistent
-print("my first name is" + Giselle + "my last name is" + Gaytan)
+print("my first name is" + name + "my last name is" + last_name)
 #number variables-- integers, floats
 #integer is a whole number 
 #float is a decimal
 
-prompt + int(input("what is your age"))
+prompt = int(input("what is your age"))
 age = 24 
-print("my age is" + str(age))
+
 print(f'my age is {age}') # f string 
 # type conversion is when we convert one type to another 
+
+# boolean types
+# true or false
+sunnyOutside = True  #/ or False
+classInSession = True # / or False 
+prompt1 = input("is class in session?")
+prompt2 = input("Is it sunny outside?")
+print(f'class is in session {classInSession}')
+print(f'sunny outside? {sunnyOutside}')
+# float input 
+prompt3 = input("what is the price of Bulls Tickets?")
+bullsTickets= 300.00
+print(f'the price of Bulls Tickets{bullsTickets}')
